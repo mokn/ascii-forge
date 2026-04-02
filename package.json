@@ -1,0 +1,28 @@
+{
+  "name": "ascii-forge",
+  "version": "0.1.0",
+  "description": "Procedural ASCII creature art engine for games. Canvas 2D → ASCII rendering pipeline with a skeleton-based creature system and visual design tool.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "ascii",
+    "ascii-art",
+    "game-engine",
+    "roguelike",
+    "procedural",
+    "canvas",
+    "creatures",
+    "pixel-art",
+    "terminal",
+    "pretext"
+  ],
+  "author": "Michael O'Rourke",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
